@@ -1,9 +1,9 @@
-# 🏥 MedicineGuardian (Violet Health Edition)
+# MedicineGuardian (Violet Health Edition)
 
 Bu proje, doktorlar ve hastalar için geliştirilmiş **Yapay Zeka Destekli Hibrit Tıbbi Takip Sistemi**dir.
 Eski karmaşık web arayüzleri yerine, modern ve hızlı bir **Mobil Uygulama (Flutter)** ve **Python Backend** mimarisine geçiş yapılmıştır.
 
-## 🚀 Proje Mimarisi
+## Proje Mimarisi
 
 Sistem 3 ana bileşenden oluşur:
 
@@ -30,7 +30,7 @@ Sistem 3 ana bileşenden oluşur:
     *   Gerçek zamanlı olarak nabız, oksijen ve aktivite verisi üretir.
     *   Verileri veritabanına yazar, böylece mobil uygulama anlık olarak güncellenir.
 
-## 🛠️ Kurulum ve Çalıştırma
+## Kurulum ve Çalıştırma
 
 Projeyi çalıştırmak için aşağıdaki adımları sırasıyla uygulayın:
 
@@ -61,7 +61,7 @@ cd mobile_app
 flutter run
 ```
 
-## 📂 Klasör Yapısı
+## Klasör Yapısı
 
 *   **`mobile_app/`**: Flutter mobil uygulama kodları.
 *   **`shared/`**: Ortak Python modülleri (Veritabanı, AI, Yardımcı araçlar).
@@ -69,7 +69,7 @@ flutter run
 *   **`api.py`**: Ana sunucu dosyası.
 *   **`run_simulation.py`**: Veri üretim betiği.
 
-## ✨ Yapılan Önemli Değişiklikler
+## Yapılan Önemli Değişiklikler
 
 *   **Eski Kodların Temizliği:** Kullanılmayan web arayüzleri, eski test dosyaları ve gereksiz veri setleri silindi. Proje boyutu küçültüldü.
 *   **AI Entegrasyonu:** Google Gemini API, "offline" gibi davranan ancak gerçek veriyle çalışan bir asistana dönüştürüldü.
@@ -77,4 +77,4 @@ flutter run
 *   **Mesajlaşma:** Doktor ve hasta arasında gerçek zamanlı (veritabanı kayıtlı) mesajlaşma altyapısı kuruldu.
 *   **UI/UX:** Modern "Violet" teması uygulandı, grafikler ve animasyonlar eklendi.
 
-Proje artık **Yarışmaya Hazır** ve **Sunuma Uygun** durumdadır. 🩺📱
+Proje artık **Yarışmaya Hazır** ve **Sunuma Uygun** durumdadır.
