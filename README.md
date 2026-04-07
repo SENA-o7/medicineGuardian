@@ -77,4 +77,4 @@ flutter run
 *   **Mesajlaşma:** Doktor ve hasta arasında gerçek zamanlı (veritabanı kayıtlı) mesajlaşma altyapısı kuruldu.
 *   **UI/UX:** Modern "Violet" teması uygulandı, grafikler ve animasyonlar eklendi.
 
-Proje artık **Yarışmaya Hazır** ve **Sunuma Uygun** durumdadır.
+
